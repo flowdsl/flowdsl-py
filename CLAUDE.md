@@ -1,4 +1,4 @@
-# FlowDSL — flowdsl-python repo
+# FlowDSL — flowdsl-py repo
 
 ## What this repo is
 The Python SDK for writing FlowDSL nodes and integrating
@@ -172,9 +172,9 @@ FLOWDSL_NODE_PORT       8001
 
 ## Relationship to redelay
 - redelay is the existing Python/FastAPI event framework
-- flowdsl-python adds FlowDSL awareness to redelay apps
+- flowdsl-py adds FlowDSL awareness to redelay apps
 - redelay events (defined as Pydantic classes) can auto-map to FlowDSL entrypoints
-- flowdsl-python does NOT replace redelay — it extends it
+- flowdsl-py does NOT replace redelay — it extends it
 
 ## Do not
 - Do not implement delivery/transport logic here — that lives in flowdsl-go
